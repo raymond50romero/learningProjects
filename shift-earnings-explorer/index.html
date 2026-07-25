@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shift Earnings Explorer</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 640px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        line-height: 1.5;
+      }
+      h1 {
+        margin-bottom: 0.25rem;
+      }
+      .hint {
+        color: #888;
+        margin-top: 0;
+      }
+      #search {
+        width: 100%;
+        padding: 0.6rem 0.75rem;
+        font-size: 1rem;
+        box-sizing: border-box;
+        margin: 1rem 0;
+      }
+      #summary {
+        background: rgba(127, 127, 127, 0.12);
+        border-radius: 8px;
+        padding: 0.75rem 1rem;
+        margin-bottom: 1rem;
+      }
+      #results {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      #results li {
+        border-bottom: 1px solid rgba(127, 127, 127, 0.25);
+        padding: 0.5rem 0;
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+      .rate {
+        font-variant-numeric: tabular-nums;
+        color: #2a9d5c;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Shift Earnings Explorer</h1>
+    <p class="hint">
+      Type a place or note to filter shifts. Summary updates when you stop
+      typing.
+    </p>
+
+    <input
+      id="search"
+      type="text"
+      placeholder="e.g. brunch, Verve, patio…"
+      autocomplete="off"
+    />
+
+    <div id="summary">Summary will appear here.</div>
+    <ul id="results"></ul>
+
+    <!-- data first, then your logic -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
